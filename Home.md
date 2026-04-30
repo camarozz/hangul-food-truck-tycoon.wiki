@@ -13,5 +13,5 @@
 
 ## 🛠️ Technical Stack
 * **Frontend:** React, TypeScript, Vite
-* **Backend/Database:** Firebase (Firestore & Authentication)
+* **Backend/Database:** Local
 * **Hosting:** Vercel
