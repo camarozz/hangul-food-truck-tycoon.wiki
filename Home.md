@@ -3,7 +3,7 @@
 **K-BITE Tycoon** is a fast-paced, time-management food truck simulation built with React and TypeScript. Start with a tiny cart and build a street-food empire by managing inventory, balancing the daily market economy, and keeping up with the relentless lunch rush!
 
 ## 🔗 Play the Game
-[Play K-BITE Tycoon Live Here!](https://hangul-food-truck-tycoon-camarozzs-projects.vercel.app/)
+[Play K-BITE Tycoon Live Here!](https://hangul-food-truck-tycoon.vercel.app/)
 
 ## 📖 Wiki Directory
 * **[Core Gameplay & Pacing](Core-Gameplay)** - Learn how time, shifts, and the reputation system work.
